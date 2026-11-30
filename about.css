@@ -42,11 +42,6 @@ body {
     color: #ab785f;
 }
 
-.nav-links .active {
-    border-bottom: 3px solid #C58C70;
-    padding-bottom: 8px;
-}
-
 .nav-buttons {
     display: flex;
     align-items: center;
@@ -134,10 +129,33 @@ body {
 
 }
 
-.hero-content>p{
+.hero-content > p{
     font-size: 21px;
     line-height: 1.5;
     margin-bottom: 28px;
     margin-top: 20px;
     
+}
+
+/* FOOTER  */
+
+
+.footer {
+    background-color: #eee6dc;
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+    padding: 10px;
+    margin-top: 10px;
+}
+
+.footer h2 {
+    font-size: 18px;
+    margin-bottom: 8px;
+}
+
+.footer p {
+    font-size: 14px;
+    margin: 5px;
+    color: #76513d;
 }
