@@ -1,0 +1,195 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #f5f1e9;
+    color: #50301f;
+    min-height: 100vh;
+    position: relative;
+}
+
+.logo{
+    position:absolute;
+    margin-top: 25px;
+    margin-left: 5%;
+    font-size: 30px;
+    font-weight: bold;
+    color: #50301f;
+    text-decoration: none;
+}
+
+.register-container{
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 90px 20px 40px;
+}
+
+.register-box{
+    width: 100%;
+    max-width: 480px;
+    padding: 40px;
+    background:#fffcf7bf ;
+    border: 1px solid #eee3d8;
+    border-radius: 35px;
+    box-shadow: 0 10px 40px #50301f0f;
+    text-align: center;
+}
+
+.input-group{
+    display:flex;
+    align-items: center;
+    width: 100%;
+    height: 52px;
+    padding: 0 15px;
+    margin-bottom: 12px;
+    border: 1px solid #e7dacc;
+    border-radius: 30px;
+    background: #faf7f2;
+    gap: 12px;
+}
+.input-group span{
+    font-size: 19px;
+}
+
+.input-group input{
+    flex: 1;
+    min-width: 0;
+    border: none;
+    outline: none;
+    background: transparent;
+    font-size: 15px;
+    color: #50301f;
+}
+
+.input-group button{
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    color: #50301f;
+}
+
+
+.terms{
+    display: flex;
+    align-items:center;
+    gap: 9px;
+    text-align: left;
+    font-size: 13px;
+    margin: 18px 0;
+}
+
+.terms a{
+    color: #50301f;
+    text-decoration: underline;
+}
+.register-btn{
+    width: 100%;
+    height: 48px;
+    border: none;
+    border-radius: 30px;
+    background:#C58C70;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.register-btn:hover{
+    background: #a96f53;
+    transform: translateY(-2px);
+}
+
+.divider{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 25px 0;
+    color: #8b7566;
+    font-size: 14px;
+}
+
+.divider::before,
+.divider::after{
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: #e7dacc;
+}
+.social-buttons{
+    display: flex;
+    gap: 12px;
+}
+.social-buttons button{
+    flex: 1;
+    height: 48px;
+    border: 1px solid #eee3d8;
+    border-radius: 30px;
+    background: #faf7f2;
+    color: #50301f;
+    font-size: 14px;
+    cursor: pointer;
+}
+.login-text{
+    margin-top: 25px;
+    font-size: 14px;
+    color: #8b7566;
+
+}
+
+.login-text a{
+    color: #a96f53;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+#message{
+    margin-top: 12px;
+    font-size: 14px;
+}
+
+.back-home{
+    position: absolute;
+    margin-top: 35px;
+    margin-left: 1350px;
+    font-size: 14px;
+    color: #8b7566;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.back-home:hover{
+    color: #C58C70;
+    transform: translateY(-4px);
+}
+
+.subtitle{
+    margin-bottom: 20px;
+}
+
+/*TABLET*/
+@media(max-width: 900px){
+    .register-box{
+        max-width: 450px;
+    }
+}
+
+/*TELEFON */
+
+@media(max-width: 600px){
+    .register-box{
+        padding: 30px 22px;
+    }
+    .register-box h1{
+        font-size: 25px;
+    }
+    .logo{
+        font-size: 25px;
+    }
+}
+
+
