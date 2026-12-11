@@ -1,0 +1,278 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #f5f1e9;
+    color: #50301f;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+}
+
+/*NAVBAR */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 20px;
+    min-height: 100px;
+}
+
+.logo {
+    font-size: 34px;
+    font-weight: bold;
+    color: #503321;
+}
+
+.nav-links {
+    display: flex;
+    gap: 40px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #503321;
+    font-size: 16px;
+}
+
+.nav-links a:hover {
+    color: #ab785f;
+}
+
+.nav-buttons {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.login-btn {
+    text-decoration: none;
+    color: #503321;
+    font-size: 16px;
+}
+
+.login-btn:hover {
+    color: #ab785f;
+}
+
+.register-btn {
+    display: inline-block;
+    text-decoration: none;
+    background-color: #C58C70;
+    color: #503321;
+    padding: 13px 27px;
+    border-radius: 30px;
+    font-size: 16px;
+    
+    transition: 0.3s;
+    
+}
+
+.register-btn:hover {
+    background-color: #ab785f;
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px #8EC5FF55;
+}
+
+
+/*CONTACT SECTION */
+
+.contact-container{
+    min-height: 80vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 35px 5.7%;
+    gap: 50px;
+}
+
+/*LEFT SIDE*/
+
+.contact-info{
+    flex: 1;
+}
+
+.small-title{
+    display: inline-block;
+    background-color: #dfb39c;
+    padding: 9px 17px;
+    border-radius: 30px;
+    font-size: 13px;
+    margin-bottom: 18px;
+}
+
+.contact-info h1{
+    font-size: 34px;
+    line-height: 1.1;
+    margin-bottom: 14px;
+    color: #50301f;
+}
+
+.description{
+    font-size: 15px;
+    line-height: 1.5;
+    margin-bottom: 23px;
+}
+
+.contact-details{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.detail{
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.detail p{
+    font-size: 14px;
+}
+
+.icon{
+    color: #a96f54;
+    font-size: 20px;
+    width: 25px;
+}
+
+/* RIGHT SIDE-FORM*/
+
+.contact-form{
+    flex: 1;
+    max-width: 435px;
+    position: relative;
+    background-color: #fffcf7;
+    padding: 25px;
+    border-radius: 28px;
+    box-shadow: 0 5px 25px #50301f0d;
+}
+
+.contact-form form{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.contact-form input,
+.contact-form textarea{
+    width: 100%;
+    border: 1px solid #eee5db;
+   border-radius: 18px;
+   padding: 13px 15px;
+   background-color: #faf7f1;
+   outline: none;
+   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+   font-size: 13px;
+   color: #50301f;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus{
+    border-color: #c38c71;
+}
+
+.contact-form textarea{
+    height: 85px;
+    resize: none;
+}
+
+.contact-form button{
+    border: none;
+    border-radius: 30px;
+    padding: 13px;
+    background-color: #bd8065;
+    color: white;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.contact-form button:hover{
+    background-color: #9f644b;
+    transform: translateY(-2px);
+}
+
+#successMessage{
+    text-align: center;
+    font-size: 13px;
+    color: #66815b;
+}
+
+/* DECORATION */
+
+.decoration{
+    position: absolute;
+    right: -30px;
+    top: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    transform: rotate(20deg);
+}
+
+.decoration span{
+    display: block;
+    width: 22px;
+    height: 3px;
+    background-color: #bd8065;
+    border-radius: 5px;
+}
+
+.decoration span:nth-child(3){
+    width: 22px;
+}
+
+/* RESPONSIVE DESIGN*/
+
+@media(max-width:768px){
+    .navbar{
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .nav-links{
+        gap: 15px;
+        order: 3;
+        width: 100%;
+        justify-content: center;
+    }
+    .contact-container{
+        flex-direction: column;
+        align-items: stretch;
+        padding: 40px 7%;
+        gap: 35px;
+    }
+
+    .contact-info h1{
+        font-size: 30px;
+    }
+    .contact-form{
+        max-width: 100%;
+    }
+    .decoration{
+        display: none;
+    }
+}
+
+@media(max-width: 450px){
+
+    .logo{
+        font-size: 25px;
+    }
+
+    .nav-buttons{
+        gap: 10px;
+    }
+    .nav-links{
+        gap: 12px;
+    }
+    .nav-links a{
+        font-size: 27px;
+    }
+
+}

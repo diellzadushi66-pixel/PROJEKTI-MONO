@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | MONO</title>
+
+    <link rel="stylesheet" href="contact.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+
+            <div class="logo">mono.</div>
+
+            <div class="nav-links">
+                <a href="index.html" class="active">Home</a>
+                <a href="features.html" class="active">Features</a>
+                <a href="about.html" class="active">About</a>
+                <a href="contact.html" class="active">Contact</a>
+            </div>
+
+            <div class="nav-buttons">
+                <a href="login.html" class="login-btn">Login</a>
+                <a href="register.html" class="register-btn">Register</a>
+            </div>
+
+         </nav>
+    </header>
+
+    <main class="contact-container">
+
+        <section class="contact-info">
+
+            <span class="small-title">• Get in Touch</span>
+
+            <h1>We'd Love to Hear <br> From You </h1>
+
+            <p class="description">
+                Have questions, feedback, or suggestions?
+                <br>
+                Our team is here to help.
+            </p>
+            <div class="contact-details">
+
+            <div class="detail">
+                <span class="icon">✉</span>
+                <p>support@mono.com</p>
+            </div>
+
+            <div class="detail">
+                <span class="icon">📍</span>
+                <p>Prishtina, Kosovo</p>
+            </div>
+            
+
+            <div class="detail">
+                <span class="icon">☎</span>
+                <p>+383 49 123 456</p>
+            </div>
+
+        </section>
+
+        <section class="contact-form">
+
+            <form id="contactForm">
+
+                <input 
+                type="text"
+                id="name"
+                placeholder="Your Name"
+                required>
+
+                <input type="email"
+                id="email"
+                placeholder="Your Email"
+                required>
+`
+                <textarea 
+                id="message"
+                placeholder="Your Message"
+                required></textarea>
+
+                <button type="submit">
+                    Send Message →
+                </button>
+
+                <p id="successMessage"></p>
+            </form>
+
+            <div class="decoration">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="contact.js"></script>
+
+    
+</body>
+</html>
