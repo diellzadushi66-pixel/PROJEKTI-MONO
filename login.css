@@ -1,0 +1,153 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background:#f8f0e7 ;
+}
+
+.login-container{
+    width: 350px;
+    padding: 30px;
+    background: #fffaf4;
+    border: 1px solid #eee2d6;
+    border-radius: 22px;
+    box-shadow: 0 8px 25px rgba(85,55,35,0.08);
+
+}
+
+.logo{
+    font-size: 20px;
+    font-weight: bold;
+    color:#49372d ;
+    margin-bottom: 35px;
+}
+
+h2{
+    text-align: center;
+    color: #49372d;
+    font-size: 23px;
+    margin-bottom: 8px;
+
+}
+
+.subtitle{
+    text-align: center;
+    font-size: 12px;
+    color:#917e70 ;
+    margin-bottom: 25px;
+}
+
+.input-group{
+    position: relative;
+    margin-bottom: 15px;
+}
+
+.input-group input:focus{
+    padding-right: 60px;
+
+}
+
+.password-group input {
+    padding-right: 60px;
+}
+
+#togglePassword{
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50);
+    border: none;
+    background: transparent;
+    color: #a66b51;
+    cursor: pointer;
+    font-size: 11px;
+
+}
+ 
+.options{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 10px;
+    color: #806e61;
+    margin: 15px 0 20px;
+}
+
+.options label{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+
+}
+
+.options a {
+    color:#a66b51 ;
+    text-decoration: none;
+}
+
+.login-btn{
+    width: 100%;
+    padding: 13px;
+    background: #bd8064;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 12px;
+    transition: 0.3;
+}
+ 
+.login-btn:hover{
+    background:  #a96d52;
+}
+
+.divider{
+    text-align: center;
+    color: #a99a8e;
+    font-size: 11px;
+    margin: 20px 0;
+}
+
+.socials-buttons{
+    display: flex;
+    gap: 12px;
+}
+
+.socials-buttons button{
+    flex: 1;
+    padding: 11px;
+    border: 1px solid #eadfd5;
+    background: #fffaf5;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 11px;
+    color: #49372d;
+
+}
+
+.socials-buttons button:hover{
+    background: #f3e8dc ;
+
+}
+
+.signup a{
+    color: #ae7459;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+@media (max-width: 400px){
+    .login-container {
+        width: 90%;
+        padding: 25px;
+    }
+}
+

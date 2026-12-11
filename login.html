@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mono-Login</title>
+
+    <link rel="stylesheet" href="login.css">
+</head>
+<body>
+
+    <div class="login-container">
+         <div class="logo">mono.</div>
+
+         <h2>Welcome Back</h2>
+         <p class="subtitle">Log in your mono account</p>
+
+         <form id="loginForm">
+
+            <div class="input-group">
+                <input
+                 type="email"
+                 id="email"
+                 placeholder="Email Adress"
+                 required
+                 >
+
+
+            </div>
+            <div class="input-group password group">
+                <input 
+                type="password"
+                placeholder="password
+                required"
+                >
+
+                <button type="button" id="togglePassword"> 
+                  Show
+                </button>
+                
+
+            </div>
+            <div class="options">
+
+                <label>
+                    <input type="checkbox">
+                    Remember me
+                </label>
+
+                <a href="#">Forgot password?</a>
+            </div>
+
+             <button type="submit" class="login-btn">
+             Log In →
+            </button>
+
+            
+         </form>
+
+         <div class="divider">or continue with</div>
+         <div class="social-buttons">
+            <button type="button">🌐 Google</button>
+            <button type="button">Apple</button>
+
+
+         </div>
+         <p class="signup">
+            Dont have an account?
+            <a href="#">Sign Up</a>
+         </p>
+    </div>
+     <script src="script.js"></script>
+</body>
+</html>
