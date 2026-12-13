@@ -105,14 +105,14 @@ body{
 }
 
 .contact-info h1{
-    font-size: 50px;
+    font-size: 70px;
     line-height: 1.1;
     margin-bottom: 14px;
     color: #50301f;
 }
 
 .description{
-    font-size: 15px;
+    font-size: 21px;
     line-height: 1.5;
     margin-bottom: 23px;
 }
@@ -130,7 +130,7 @@ body{
 }
 
 .detail p{
-    font-size: 14px;
+    font-size: 18px;
 }
 
 .icon{
@@ -142,8 +142,10 @@ body{
 /* RIGHT SIDE-FORM*/
 
 .contact-form{
+    width: 500px;
+    height: 400px;
     flex: 1;
-    max-width: 435px;
+    /* max-width: 435px; */
     position: relative;
     margin-right: 150px;
     background-color: #fffcf7;
@@ -155,7 +157,8 @@ body{
 .contact-form form{
     display: flex;
     flex-direction: column;
-    gap: 12px;
+    gap: 13px;
+    margin-top: 40px;
 }
 
 .contact-form input,
@@ -163,7 +166,7 @@ body{
     width: 100%;
     border: 1px solid #eee5db;
    border-radius: 18px;
-   padding: 13px 15px;
+   padding: 20px 15px;
    background-color: #faf7f1;
    outline: none;
    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
@@ -177,7 +180,7 @@ body{
 }
 
 .contact-form textarea{
-    height: 85px;
+    height: 90px;
     resize: none;
 }
 
@@ -202,6 +205,29 @@ body{
     text-align: center;
     font-size: 13px;
     color: #66815b;
+}
+
+/* FOOTER  */
+
+
+.footer {
+    background-color: #eee6dc;
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+    padding: 10px;
+    margin-top: 10px;
+}
+
+.footer h2 {
+    font-size: 18px;
+    margin-bottom: 8px;
+}
+
+.footer p {
+    font-size: 14px;
+    margin: 5px;
+    color: #76513d;
 }
 
 /* RESPONSIVE DESIGN*/
