@@ -14,8 +14,9 @@ body{
 }
 
 .login-container{
-    width: 350px;
-    padding: 30px;
+    width: 500px;
+    height: 600px;
+    padding: 60px;
     background: #fffaf4;
     border: 1px solid #eee2d6;
     border-radius: 22px;
@@ -24,23 +25,44 @@ body{
 }
 
 .logo{
-    font-size: 20px;
+    position: absolute;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    top: 25px;
+    left: 32px;
+    font-size: 25px;
     font-weight: bold;
     color:#49372d ;
     margin-bottom: 35px;
 }
 
+.back-home{
+    position: absolute;
+    margin-top: -88px;
+    margin-left: 780px;
+    font-size: 14px;
+    color: #8b7566;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.back-home:hover{
+    color: #C58C70;
+    transform: translateY(-4px);
+}
+
 h2{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     text-align: center;
     color: #49372d;
-    font-size: 23px;
+    font-size: 35px;
     margin-bottom: 8px;
 
 }
 
 .subtitle{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     text-align: center;
-    font-size: 12px;
+    font-size: 15px;
     color:#917e70 ;
     margin-bottom: 25px;
 }
@@ -48,6 +70,17 @@ h2{
 .input-group{
     position: relative;
     margin-bottom: 15px;
+}
+
+.input-group input{
+    width: 100%;
+    padding: 20px 25px;
+    border: 1px solid #eadfd5;
+    border-radius: 20px;
+    background: #fffaf5;
+    outline: none;
+    font-size: 13px;
+    color: #49372d;
 }
 
 .input-group input:focus{
@@ -63,12 +96,12 @@ h2{
     position: absolute;
     right: 12px;
     top: 50%;
-    transform: translateY(-50);
+    transform: translateY(-50%);
     border: none;
     background: transparent;
     color: #a66b51;
     cursor: pointer;
-    font-size: 11px;
+    font-size: 13px;
 
 }
  
@@ -76,7 +109,7 @@ h2{
     display: flex;
     justify-content: space-between;
     align-items: center;
-    font-size: 10px;
+    font-size: 11px;
     color: #806e61;
     margin: 15px 0 20px;
 }
@@ -95,14 +128,14 @@ h2{
 
 .login-btn{
     width: 100%;
-    padding: 13px;
+    padding: 15px;
     background: #bd8064;
     color: white;
     border: none;
     border-radius: 20px;
     cursor: pointer;
-    font-size: 12px;
-    transition: 0.3;
+    font-size: 14px;
+    transition: 0.3s;
 }
  
 .login-btn:hover{
@@ -112,37 +145,46 @@ h2{
 .divider{
     text-align: center;
     color: #a99a8e;
-    font-size: 11px;
+    font-size: 13px;
     margin: 20px 0;
 }
 
-.socials-buttons{
+.social-buttons{
     display: flex;
     gap: 12px;
 }
 
-.socials-buttons button{
+.social-buttons button{
     flex: 1;
-    padding: 11px;
+    padding: 16px;
     border: 1px solid #eadfd5;
     background: #fffaf5;
     border-radius: 20px;
     cursor: pointer;
-    font-size: 11px;
+    font-size: 13px;
     color: #49372d;
 
 }
 
-.socials-buttons button:hover{
+.social-buttons button:hover{
     background: #f3e8dc ;
 
+}
+
+.signup{
+    font-size: 12px;
+    text-align: center;
+    margin-top: 13px;
 }
 
 .signup a{
     color: #ae7459;
     text-decoration: none;
     font-weight: bold;
+    font-size: 13px;
 }
+
+
 
 @media (max-width: 400px){
     .login-container {

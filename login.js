@@ -1,7 +1,7 @@
 const password = document.getElementById("password");
 const togglePassword = document.getElementById("togglePassword");
 
-togglePassword.addEventListener("click,function"() {
+togglePassword.addEventListener("click",function() {
 
 if(password.type=== "password"){
     password.type = "text";
@@ -15,7 +15,7 @@ if(password.type=== "password"){
 
 const loginForm = document.getElementById("loginForm");
 
-loginForm.addEventListener("submit, function(event){
+loginForm.addEventListener("submit", function(event){
     
     event.preventDefault();
 
