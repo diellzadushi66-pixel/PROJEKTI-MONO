@@ -32,4 +32,6 @@ form.addEventListener("submit", function(event){
 
     message.textContent="Welcome to MONO, " + fullname + "!";
     message.style.color="green";
+
+    window.location.href = "index.html";
 });
